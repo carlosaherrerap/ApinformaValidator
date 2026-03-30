@@ -3,8 +3,6 @@ node_modules/
 package-lock.json
 
 # Entorno
-.env
-.env.local
 
 # Logs
 *.log
@@ -21,7 +19,6 @@ __pycache__/
 scripts/__pycache__/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -30,3 +27,7 @@ scripts/__pycache__/
 db_data/
 brain/
 .gemini/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
