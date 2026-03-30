@@ -12,6 +12,8 @@ import sys
 import logging
 from faker import Faker
 
+import utils.transport
+import utils.session
 # Configuración por defecto
 DEFAULT_API_BASE = "http://localhost:3000/v1/api"
 DEFAULT_TOTAL = 500
